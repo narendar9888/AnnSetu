@@ -1,4 +1,4 @@
-# 🍱 FoodRescue — Smart Food Donation & Rescue Platform
+# 🍱 AnnSetu — Smart Food Donation & Rescue Platform
 
 <p align="center">
   <b>Turning Surplus Food into Someone's Next Meal.</b>
@@ -22,7 +22,7 @@
 
 Every day, restaurants, hotels, hostels, supermarkets, and event organizers dispose of large quantities of edible food, while many communities struggle with food insecurity.
 
-**FoodRescue** is a technology-driven food donation and rescue platform designed to bridge this gap.
+**AnnSetu** is a technology-driven food donation and rescue platform designed to bridge this gap.
 
 It provides a centralized ecosystem where food donors can list surplus food, NGOs can discover and request donations, and volunteers can coordinate pickups and deliveries.
 
@@ -147,7 +147,7 @@ flowchart TD
 
 ## 🏗️ System Architecture
 
-FoodRescue follows a modular full-stack architecture that separates the frontend, backend services, database, and external integrations.
+AnnSetu follows a modular full-stack architecture that separates the frontend, backend services, database, and external integrations.
 
 ```mermaid
 flowchart TB
@@ -177,7 +177,7 @@ flowchart TB
 
 ## 🗄️ Database Design
 
-FoodRescue uses PostgreSQL to manage relationships between users, donations, requests, and delivery operations.
+AnnSetu uses PostgreSQL to manage relationships between users, donations, requests, and delivery operations.
 
 ### Core Database Entities
 
@@ -225,9 +225,9 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/FoodRescue.git
+git clone https://github.com/YOUR_USERNAME/AnnSetu.git
 
-cd FoodRescue
+cd AnnSetu
 ```
 
 ### 2. Setup Backend
@@ -242,7 +242,7 @@ Create a `.env` file:
 
 ```env
 PORT=5000
-DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/foodrescue"
+DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/AnnSetu"
 JWT_SECRET=your_secure_secret
 CLIENT_URL=http://localhost:5173
 ```
@@ -307,7 +307,7 @@ Backend:  http://localhost:5000
 
 ## 📊 Impact & Success Metrics
 
-FoodRescue is designed to measure its real-world impact through:
+AnnSetu is designed to measure its real-world impact through:
 
 | Metric | Description |
 |---|---|
@@ -372,7 +372,7 @@ This project demonstrates practical engineering skills in:
 
 ## 🌱 Social Impact
 
-FoodRescue is more than a food donation application. It is an attempt to build a technology-enabled ecosystem where surplus food becomes an opportunity to support communities.
+AnnSetu is more than a food donation application. It is an attempt to build a technology-enabled ecosystem where surplus food becomes an opportunity to support communities.
 
 **Less Waste. More Meals. Stronger Communities.**
 
